@@ -54,7 +54,7 @@
 							</tool>
 							<tool id="com.arm.tool.c.linker.v6.base.var.arm_compiler_6-6.615564077" name="Arm Linker 6" superClass="com.arm.tool.c.linker.v6.base.var.arm_compiler_6-6">
 								<option id="com.arm.tool.c.linker.option.entry.1339284668" name="Image entry point (--entry)" superClass="com.arm.tool.c.linker.option.entry" useByScannerDiscovery="false" value="__vector_table" valueType="string"/>
-								<option id="com.arm.tool.c.linker.option.scatter.197460871" name="Scatter file (--scatter)" superClass="com.arm.tool.c.linker.option.scatter" useByScannerDiscovery="false" value="C:\Users\AORUS\Work_space\ELEC5620M-Resources\ScatterFiles\OnChipRam.scat" valueType="string"/>
+								<option id="com.arm.tool.c.linker.option.scatter.197460871" name="Scatter file (--scatter)" superClass="com.arm.tool.c.linker.option.scatter" useByScannerDiscovery="false" value="C:\Users\vimal\Downloads\ELEC5620M-Resources\ScatterFiles\OnChipRam.scat" valueType="string"/>
 							</tool>
 							<tool id="com.arm.tool.librarian.v6.base.var.arm_compiler_6-6.1210365967" name="Arm Librarian 6" superClass="com.arm.tool.librarian.v6.base.var.arm_compiler_6-6"/>
 						</toolChain>

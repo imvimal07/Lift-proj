@@ -1,29 +1,21 @@
 /*
  * Lift_Music.h
  *
- *  Created on: 14 Apr 2026
- *      Author: Gordon Lee
+ *  Created on: 23 Apr 2026
+ *      Author: AORUS
  *
- *   This is a header file to play awkward lift music when operating (Going up or down)
- *
+ *      This file carry data for lift music
  *
  */
 
 #ifndef LIFT_MUSIC_H_
 #define LIFT_MUSIC_H_
 
-#include "DE1SoC_WM8731/DE1SoC_WM8731.h"
-#include "HPS_Watchdog/HPS_Watchdog.h"
+#define MUSIC_SAMPLE_RATE  48000
+#define MUSIC_NUM_SAMPLES  480000
+#define MUSIC_DATA_LEN     960000
 
 
-//Include Floating Point Math Libraries
-#include <math.h>
+extern const unsigned char music_raw[];
 
-
-//Defining audio N-bit constants - taken from the lab note and Task 3-1ToneGenerator
-#define FSR = 48000 //Fixed Sample Rate (reference clock frequency)
-#define M_2PI = 6.2832 //Maximum phase of a radius
-
-
-
-#endif /* LIFT_MUSIC_H_ */
+#endif /* TEST_AUDIO_DATA2_H_ */
